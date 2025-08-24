@@ -1,0 +1,134 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Author>Eduweb</Author>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>8676</WindowHeight>
+  <WindowWidth>23040</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Center"/>
+   <Font ss:FontName="Times New Roman"/>
+  </Style>
+  <Style ss:ID="m1287720551552">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet1">
+  <Table ss:ExpandedColumnCount="11" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:DefaultColumnWidth="42" ss:DefaultRowHeight="13.2">
+   <Column ss:Index="2" ss:Width="57"/>
+   <Column ss:Width="72.599999999999994"/>
+   <Column ss:Width="71.400000000000006"/>
+   <Column ss:Index="6" ss:Width="70.8"/>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="2"><Data ss:Type="String">Đại học Công nghiệp Hà Nội</Data></Cell>
+    <Cell ss:Index="5" ss:MergeAcross="4"><Data ss:Type="String">Cộng Hòa Xã Hội Chủ Nghĩa Việt Nam</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="2"><Data ss:Type="String">Ban Quản lý đào tạo</Data></Cell>
+    <Cell ss:Index="5" ss:MergeAcross="4"><Data ss:Type="String">Độc lập  - Tự do - Hạnh Phúc</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="4"><Data ss:Type="String">Bảng ghi điểm kết thúc học phần</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="4"><Data ss:Type="String">Học kỳ 1 - Năm học 2024-2025</Data></Cell>
+   </Row>
+   <Row ss:Index="7" ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="3"><Data ss:Type="String">Tên môn học: Tin học đại cương</Data></Cell>
+    <Cell ss:MergeAcross="3"><Data ss:Type="String">Mã môn học/ ghép thi/tổ thi: TH01009/09/001</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="3"><Data ss:Type="String">Ngày thi: 10/08/2025</Data></Cell>
+    <Cell ss:MergeAcross="1"><Data ss:Type="String">Phòng thi: THCNTT01</Data></Cell>
+    <Cell ss:MergeAcross="1"><Data ss:Type="String">Bắt đầu: Tiết 2</Data></Cell>
+    <Cell ss:MergeAcross="2"><Data ss:Type="String">Thời gian: 2 tiết</Data></Cell>
+   </Row>
+   <Row ss:Index="10" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">STT</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Mã SV</Data></Cell>
+    <Cell ss:MergeAcross="1" ss:StyleID="m1287720551552"><Data ss:Type="String">Họ tên</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Ngày sinh</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tên Lớp</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Điểm thi</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Số tờ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Ký tên</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Ghi chú</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s63"/>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">quiz_data__id</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">quiz_data_firstN</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">quiz_data_lastN</Data></Cell>
+    <Cell ss:StyleID="s63"/>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">quiz_data_class</Data></Cell>
+    <Cell ss:StyleID="s63"/>
+    <Cell ss:StyleID="s63"/>
+    <Cell ss:StyleID="s63"/>
+    <Cell ss:StyleID="s63"/>
+   </Row>
+   <Row ss:Index="13" ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="3"><Data ss:Type="String">Số sinh viên  trong danh sách: 39</Data></Cell>
+    <Cell ss:Index="6" ss:MergeAcross="4"><Data ss:Type="String">Hà Nội, Ngày    tháng    năm</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="3"><Data ss:Type="String">Cán bộ Coi thi, Chấm thi, Ghép phách 1</Data></Cell>
+    <Cell ss:Index="6" ss:MergeAcross="4"><Data ss:Type="String">Cán bộ Coi thi, Chấm thi, Ghép phách 2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="6" ss:MergeAcross="4"><Data ss:Type="String">(Ký và ghi rõ họ tên)</Data></Cell>
+   </Row>
+   <Row ss:Index="21" ss:AutoFitHeight="0">
+    <Cell ss:Index="6" ss:MergeAcross="2"><Data ss:Type="String">Trưởng bộ môn</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <Unsynced/>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>1</ActiveRow>
+     <RangeSelection>R2C1:R2C3</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <x:WorksheetOptions>
+   <x:Selected/>
+  </x:WorksheetOptions>
+</Workbook>
